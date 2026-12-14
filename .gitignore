@@ -1,0 +1,20 @@
+# Whitelist: ignore everything, then allow only what should sync.
+/*
+!/.gitignore
+!/README.md
+!/install.ps1
+!/install.sh
+!/sync.ps1
+!/CLAUDE.md
+!/settings.json
+!/agents/
+!/mods/
+!/skills/
+/skills/.trash/
+/skills/synced/
+/skills/img2threejs/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
